@@ -1,0 +1,10 @@
+{
+  "name": "cocuk-sarki-studyosu",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Claude CLI'a bagli dashboard'dan tek tikla animasyonlu cocuk sarkisi videosu ureten stüdyo (MVP)",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js"
+  }
+}

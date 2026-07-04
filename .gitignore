@@ -1,0 +1,8 @@
+# gizli anahtarlar — asla commit'lenmez
+**/.env
+
+# üretilen medya ve bağımlılıklar
+**/output/
+**/node_modules/
+**/.playwright-mcp/
+*.log

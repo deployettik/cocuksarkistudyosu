@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Çocuk Şarkı Stüdyosu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">🎵</div>
+      <div>
+        <h1>Çocuk Şarkı Stüdyosu</h1>
+        <p class="sub">Claude CLI'a bağlı — tek tıkla animasyonlu çocuk şarkısı videosu</p>
+      </div>
+      <span class="badge" id="mode">mock</span>
+    </header>
+
+    <form id="form" class="panel controls">
+      <label>Tema
+        <input id="theme" type="text" value="kırmızı balık" placeholder="ör. hayvanlar, sayılar, renkler" />
+      </label>
+      <label>Yaş
+        <select id="age"><option>2</option><option selected>3</option><option>4</option><option>5</option></select>
+      </label>
+      <label>Dil
+        <select id="lang"><option value="tr" selected>Türkçe</option><option value="en">İngilizce</option></select>
+      </label>
+      <label>Stil
+        <select id="style"><option value="2d">2D düz</option><option value="3d">3D pixar</option><option value="cutout">Kesme kağıt</option></select>
+      </label>
+      <button id="go" type="submit">✨ Şarkıyı Üret</button>
+    </form>
+
+    <div class="stages" id="stages">
+      <div class="stage" data-id="concept"><span class="dot"></span><span class="s-label">Söz & Storyboard</span></div>
+      <div class="stage" data-id="music"><span class="dot"></span><span class="s-label">Müzik & Vokal</span></div>
+      <div class="stage" data-id="visuals"><span class="dot"></span><span class="s-label">Görseller & Animasyon</span></div>
+      <div class="stage" data-id="assemble"><span class="dot"></span><span class="s-label">Montaj (ffmpeg)</span></div>
+    </div>
+
+    <div class="grid">
+      <section class="panel">
+        <h2 id="song-title">Şarkı</h2>
+        <ol id="lyrics" class="lyrics"></ol>
+        <h3>Sahneler</h3>
+        <div id="thumbs" class="thumbs"></div>
+      </section>
+      <section class="panel">
+        <h2>Çıktı</h2>
+        <div id="video-box" class="video-box"><span class="placeholder">Video burada görünecek</span></div>
+        <a id="download" class="download hidden" download>⬇️ Videoyu indir</a>
+      </section>
+    </div>
+
+    <pre id="log" class="log"></pre>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
